@@ -1,8 +1,8 @@
 # Canyon Cup — Sunset Derby Soccer
 
-![make.fun](https://make.fun/badge/best-soccer-game-20261207-1600.svg)
-![rank](https://make.fun/badge/best-soccer-game-20261207-1600/E29A/soccer-game-v3/rank.svg)
-![reward](https://make.fun/badge/best-soccer-game-20261207-1600/E29A/soccer-game-v3/reward.svg)
+[![make.fun](https://make.fun/badge/best-soccer-game-20261207-1600.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600)
+[![rank](https://make.fun/badge/best-soccer-game-20261207-1600/E29A/soccer-game-v3/rank.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600/leaderboard)
+[![reward](https://make.fun/badge/best-soccer-game-20261207-1600/E29A/soccer-game-v3/reward.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600)
 
 A complete 6v6 soccer game in a canyon stadium at sunset: Ember (orange)
 against Lagoon (teal), full pitch with boxes, arcs, nets and corner flags,
